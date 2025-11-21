@@ -2,10 +2,12 @@
 
 // GANTI BAGIAN DI BAWAH INI DENGAN KODE CONFIG DARI FIREBASE CONSOLE!
 const firebaseConfig = {
-    apiKey: "GANTI_INI_DENGAN_KUNCI_ANDA", 
-    authDomain: "GANTI_INI_DENGAN_DOMAIN_ANDA",
-    projectId: "GANTI_INI_DENGAN_PROJECTID_ANDA",
-    // Tambahkan semua baris config lainnya dari Firebase Console di sini
+	apiKey: "AIzaSyB4IeU_7ViQ2kU808nmvQT2fCl-hUhBYQw",
+	authDomain: "misterididesa.firebaseapp.com",
+	projectId: "misterididesa",
+	storageBucket: "misterididesa.firebasestorage.app",
+	messagingSenderId: "545743063394",
+	appId: "1:545743063394:web:adc0c1888170772168043b"
 };
 
 const app = firebase.initializeApp(firebaseConfig);
